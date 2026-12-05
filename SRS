@@ -1,0 +1,73 @@
+1.Document SRS:
+
+Un document SRS conține:
+	-Descrierea aplicației (scopul)
+	-Modulele aplicației
+	-Cerințele și Constrângerile
+
+
+1.1) Descrierea lucrării și a aplicației
+
+1.1.1 Scopul și obiectivele
+Scopul principal al acestei lucrări este planificarea detaliată a creării unei aplicații web de tip magazin online simplu. Lucrarea acoperă etapele esențiale de analiză, specificare a cerințelor, modelare UML, prototipare și gestionare a versiunilor prin Git/GitHub.
+Obiectivele lucrării:
+-Definirea clară a cerințelor funcționale și non-funcționale (SRS);
+-Modelarea interacțiunilor prin diagrame UML (Use Case și Activity);
+-Crearea unui prototip vizual (Figma) pentru paginile esențiale;
+-Inițializarea și documentarea unui repository GitHub;
+-Demonstrarea înțelegerii procesului de planificare a dezvoltării software.
+1.1.2. Descrierea aplicației
+Aplicația „Magazin Online Simplu” este o platformă e-commerce minimală care permite utilizatorilor să caute produse, să le adauge în coșul de cumpărături și să finalizeze comenzi. Administratorul poate gestiona catalogul de produse și comenzile.
+Utilizatori țintă:
+-Clienți (utilizatori finali): persoane care doresc să cumpere produse online (electronice, accesorii etc.);
+-Administratori: personalul care gestionează produsele, stocurile și comenzile.
+1.1.3. Tehnologii propuse
+Pentru dezvoltarea ulterioară a aplicației se propun următoarele tehnologii:
+-Frontend: HTML5, CSS3, JavaScript
+-Backend: C++ (presupunem)
+-Bază de date: MySQL
+-Prototipare: Figma
+-Control versiuni: Git + GitHub
+-Diagrame: PlantUML
+
+
+1.2) Modulele aplicației
+
+Aplicația este structurată pe module logice care asigură separarea responsabilităților și facilitează dezvoltarea și mentenanța:
+1.2.1. Modulul de autentificare și autorizare
+Gestionează înregistrarea, autentificarea utilizatorilor (client / admin) și controlul accesului pe bază de roluri.
+1.2.2. Modulul Catalog produse
+Permite listarea, căutarea și filtrarea produselor. Include detaliile produsului (nume, preț, descriere, imagine, stoc).
+1.2.3. Modulul Coș de cumpărături
+Permite adăugarea / eliminarea produselor, modificarea cantităților și calcularea totalului. Coșul este legat de sesiunea utilizatorului.
+1.2.4. Modulul Finalizare comandă (Checkout)
+Colectează datele de livrare, metoda de plată, confirmă comanda și generează o confirmare (email / pagină de succes).
+1.2.5. Modulul Administrare
+Interfață destinată administratorului: adăugare / editare / ștergere produse, vizualizare și actualizare status comenzi.
+1.2.6. Modulul Notificări
+Trimite email-uri de confirmare a comenzii și eventual notificări de status.
+
+
+1.3)Cerințele și Constrîngerile
+
+Cerințele pe care trebuie să le îndeplinească aplicația „Magazin Online Simplu”:
+
+1.3.1. Cerințe funcționale
+Cerințele funcționale principale:
+-Căutare produse: Utilizatorul poate căuta produse după nume, categorie sau cuvinte cheie. Rezultatele se afișează în listă cu paginare
+-Coș de cumpărături: Utilizatorul poate adăuga produse în coș, modifica cantitatea, elimina produse și vizualiza totalul
+-Vizualizare detaliu produs: Afișarea numelui, prețului, descrierii, imaginii și stocului disponibil
+-Finalizare comandă: Introducerea datelor de livrare, alegerea metodei de plată și confirmarea comenzii
+-Autentificare / Înregistrare: Crearea contului și autentificarea pentru a salva coșul și a plasa comenzi
+-Gestionare produse (Admin): Adăugare, editare, ștergere produse din catalog
+-Gestionare comenzi (Admin): Vizualizarea comenzilor și actualizarea statusului (în procesare, expediată, finalizată)
+3.2. Cerințe non-funcționale
+-Performanță: Timpul de încărcare a oricărei pagini trebuie să fie sub 2 secunde
+-Usability: Interfața trebuie să fie intuitivă și ușor de utilizat
+-Securitate: Parolele se stochează hash-uite; sesiunile sunt protejate; input-ul este validat împotriva XSS/SQL Injection
+-Disponibilitate: Aplicația trebuie să fie disponibilă 99% din timp (în afara mentenanțelor programate)
+-Scalabilitate: Arhitectura trebuie să permită creșterea numărului de utilizatori și produse fără redesign major
+3.3. Constrângeri
+-Aplicația va fi web-based (browser modern)
+-Nu se implementează plăți reale în această fază de planificare
+-Documentația și prototipul trebuie să fie pe GitHub
