@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+actor Client
+actor Admin
+rectangle "Magazin Online" {
+  usecase "Căutare produse" as UC1
+  usecase "Vizualizare produs" as UC2
+  usecase "Adăugare în coș" as UC3
+  usecase "Gestionare coș" as UC4
+  usecase "Finalizare comandă" as UC5
+  usecase "Autentificare" as UC6
+  usecase "Adăugare produse" as UC7
+  usecase "Editare produse" as UC8
+  usecase "Ștergere produse" as UC9
+  usecase "Gestionare comenzi" as UC10
+}
+Client --> UC1
+Client --> UC2
+Client --> UC3
+Client --> UC4
+Client --> UC5
+Client --> UC6
+Admin --> UC6
+Admin --> UC7
+Admin --> UC8
+Admin --> UC9
+Admin --> UC10
+@enduml
