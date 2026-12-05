@@ -1,0 +1,15 @@
+@startuml
+start
+:Vizualizare coș;
+:Introducere date livrare;
+repeat :Selectare metodă plată;
+:Confirmare comandă;
+:Procesare plată;
+if (Plată reușită?) then (da)
+  :Generare confirmare;
+  :Trimitere email;
+  stop
+else (nu)
+  :Afișare eroare;
+endif
+@enduml
